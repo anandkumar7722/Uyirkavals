@@ -1,0 +1,130 @@
+﻿
+> Configure project :app
+w: file:///C:/Users/ASUS/Desktop/Projects/Nirbhay/app/build.gradle.kts:30:5: 'fun BaseAppModuleExtension.kotlinOptions(configure: Action<KotlinJvmOptions>): Unit' is deprecated. The kotlinOptions types are deprecated, please migrate to the compilerOptions types. More details are here: https://kotl.in/u1r8ln.
+
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:checkDebugAarMetadata
+> Task :app:generateDebugResValues
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:mergeDebugResources
+> Task :app:packageDebugResources
+> Task :app:parseDebugLocalResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:processDebugResources
+> Task :app:kaptGenerateStubsDebugKotlin
+.\gradlew.bat : exception: warning: kapt currently doesn't support language version 2.0+. Falling back to 1.9.
+At line:1 char:45
++ ... Projects\Nirbhay ; .\gradlew.bat :app:compileDebugKotlin 2>&1 | Out-F ...
++                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (exception: warn...ng back to 1.9.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+> Task :app:kaptDebugKotlin
+> Task :app:compileDebugKotlin
+exception: app\src\main\java\com\hacksrm\nirbhay\FallDetectionService.kt:161:52: warning: 'class LocalBroadcastManager : Any' is deprecated. Deprecated in Java.
+exception:             androidx.localbroadcastmanager.content.LocalBroadcastManager.getInstance(this)
+exception:                                                    ^^^^^^^^^^^^^^^^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\MainActivity.kt:25:8: warning: 'class LocalBroadcastManager : Any' is deprecated. Deprecated in Java.
+exception: import androidx.localbroadcastmanager.content.LocalBroadcastManager
+exception:        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\MainActivity.kt:141:9: warning: 'class LocalBroadcastManager : Any' is deprecated. Deprecated in Java.
+exception:         LocalBroadcastManager.getInstance(this).registerReceiver(
+exception:         ^^^^^^^^^^^^^^^^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\MainActivity.kt:190:9: warning: 'class LocalBroadcastManager : Any' is deprecated. Deprecated in Java.
+exception:         LocalBroadcastManager.getInstance(this).unregisterReceiver(sosReceiver)
+exception:         ^^^^^^^^^^^^^^^^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\ScreamDetectionService.kt:14:8: warning: 'class LocalBroadcastManager : Any' is deprecated. Deprecated in Java.
+exception: import androidx.localbroadcastmanager.content.LocalBroadcastManager
+exception:        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\ScreamDetectionService.kt:194:13: warning: 'class LocalBroadcastManager : Any' is deprecated. Deprecated in Java.
+exception:             LocalBroadcastManager.getInstance(this).sendBroadcast(sosIntent)
+exception:             ^^^^^^^^^^^^^^^^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\screens\Stealth_Dashboard\EmergencyContact.kt:659:13: warning: 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: 
+Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+exception:             quadraticBezierTo(cx, h * 0.41f, cx + w * 0.08f, h * 0.35f)
+exception:             ^^^^^^^^^^^^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\screens\Stealth_Dashboard\EmergencyContact.kt:720:13: warning: 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: 
+Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+exception:             quadraticBezierTo(cx, h * 0.40f, cx + w * 0.08f, h * 0.36f)
+exception:             ^^^^^^^^^^^^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\screens\SystemDiagnosticsScreen.kt:33:8: warning: 'class LocalBroadcastManager : Any' is deprecated. Deprecated in Java.
+exception: import androidx.localbroadcastmanager.content.LocalBroadcastManager
+exception:        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\screens\SystemDiagnosticsScreen.kt:149:9: warning: 'class LocalBroadcastManager : Any' is deprecated. Deprecated in Java.
+exception:         LocalBroadcastManager.getInstance(context).registerReceiver(receiver, filter)
+exception:         ^^^^^^^^^^^^^^^^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\screens\SystemDiagnosticsScreen.kt:152:13: warning: 'class LocalBroadcastManager : Any' is deprecated. Deprecated in Java.
+exception:             LocalBroadcastManager.getInstance(context).unregisterReceiver(receiver)
+exception:             ^^^^^^^^^^^^^^^^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\screens\SystemDiagnosticsScreen.kt:473:21: warning: 'class LocalBroadcastManager : Any' is deprecated. Deprecated in Java.
+exception:                     LocalBroadcastManager.getInstance(context).sendBroadcast(intent)
+exception:                     ^^^^^^^^^^^^^^^^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\screens\SystemDiagnosticsScreen.kt:503:21: warning: 'class LocalBroadcastManager : Any' is deprecated. Deprecated in Java.
+exception:                     LocalBroadcastManager.getInstance(context).sendBroadcast(intent)
+exception:                     ^^^^^^^^^^^^^^^^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\screens\SystemDiagnosticsScreen.kt:531:21: warning: 'class LocalBroadcastManager : Any' is deprecated. Deprecated in Java.
+exception:                     LocalBroadcastManager.getInstance(context).sendBroadcast(intent)
+exception:                     ^^^^^^^^^^^^^^^^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\sos\AudioRecorder.kt:45:20: warning: 'constructor(): MediaRecorder' is deprecated. Deprecated in Java.
+exception:         recorder = MediaRecorder()
+exception:                    ^^^^^^^^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\sos\SosPhotoCapture.kt:143:49: warning: 'fun resume(value: CameraDevice?, onCancellation: ((@ParameterName(...) Throwable) -> 
+Unit)?): Unit' is deprecated. Use the overload that also accepts the `value` and the coroutine context in lambda.
+exception:                         if (cont.isActive) cont.resume(camera) {}
+exception:                                                 ^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\sos\SosPhotoCapture.kt:148:49: warning: 'fun resume(value: CameraDevice?, onCancellation: ((@ParameterName(...) Throwable) -> 
+Unit)?): Unit' is deprecated. Use the overload that also accepts the `value` and the coroutine context in lambda.
+exception:                         if (cont.isActive) cont.resume(null) {}
+exception:                                                 ^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\sos\SosPhotoCapture.kt:153:49: warning: 'fun resume(value: CameraDevice?, onCancellation: ((@ParameterName(...) Throwable) -> 
+Unit)?): Unit' is deprecated. Use the overload that also accepts the `value` and the coroutine context in lambda.
+exception:                         if (cont.isActive) cont.resume(null) {}
+exception:                                                 ^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\sos\SosPhotoCapture.kt:158:41: warning: 'fun resume(value: CameraDevice?, onCancellation: ((@ParameterName(...) Throwable) -> 
+Unit)?): Unit' is deprecated. Use the overload that also accepts the `value` and the coroutine context in lambda.
+exception:                 if (cont.isActive) cont.resume(null) {}
+exception:                                         ^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\sos\SosPhotoCapture.kt:187:41: warning: 'fun resume(value: CameraCaptureSession?, onCancellation: ((@ParameterName(...) 
+Throwable) -> Unit)?): Unit' is deprecated. Use the overload that also accepts the `value` and the coroutine context in lambda.
+exception:                 if (cont.isActive) cont.resume(null) {}
+exception:                                         ^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\sos\SosPhotoCapture.kt:219:57: warning: 'fun resume(value: File?, onCancellation: ((@ParameterName(...) Throwable) -> Unit)?): 
+Unit' is deprecated. Use the overload that also accepts the `value` and the coroutine context in lambda.
+exception:                                 if (cont.isActive) cont.resume(photoFile) {}
+exception:                                                         ^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\sos\SosPhotoCapture.kt:222:57: warning: 'fun resume(value: File?, onCancellation: ((@ParameterName(...) Throwable) -> Unit)?): 
+Unit' is deprecated. Use the overload that also accepts the `value` and the coroutine context in lambda.
+exception:                                 if (cont.isActive) cont.resume(null) {}
+exception:                                                         ^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\sos\SosPhotoCapture.kt:227:53: warning: 'fun resume(value: File?, onCancellation: ((@ParameterName(...) Throwable) -> Unit)?): 
+Unit' is deprecated. Use the overload that also accepts the `value` and the coroutine context in lambda.
+exception:                             if (cont.isActive) cont.resume(null) {}
+exception:                                                     ^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\sos\SosPhotoCapture.kt:247:57: warning: 'fun resume(value: File?, onCancellation: ((@ParameterName(...) Throwable) -> Unit)?): 
+Unit' is deprecated. Use the overload that also accepts the `value` and the coroutine context in lambda.
+exception:                                 if (cont.isActive) cont.resume(null) {}
+exception:                                                         ^^^^^^
+exception: app\src\main\java\com\hacksrm\nirbhay\sos\SosPhotoCapture.kt:252:49: warning: 'fun resume(value: File?, onCancellation: ((@ParameterName(...) Throwable) -> Unit)?): 
+Unit' is deprecated. Use the overload that also accepts the `value` and the coroutine context in lambda.
+exception:                         if (cont.isActive) cont.resume(null) {}
+exception:                                                 ^^^^^^
+
+[Incubating] Problems report is available at: file:///C:/Users/ASUS/Desktop/Projects/Nirbhay/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 4m 38s
+16 actionable tasks: 16 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.2.1/userguide/configuration_cache_enabling.html
