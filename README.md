@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/🛡️_NIRBHAY-Women's_Safety_Network-dc2626?style=for-the-badge&labelColor=0f0f0f" alt="Nirbhay"/>
+  <img src="https://img.shields.io/badge/🛡️_NIRBHAY-Women's_Safety_Network-dc2626?style=for-the-badge&labelColor=0f0f0f" alt="Uyirkavals"/>
 </p>
 
 <h1 align="center">
   <img src="https://em-content.zobj.net/source/apple/391/shield_1f6e1-fe0f.png" width="42" align="center"/>
-  NIRBHAY 
+   Uyirkavals
 </h1>
 
 <p align="center">
@@ -46,7 +46,7 @@
 
 In India, **87% of women** have experienced harassment in public spaces. Traditional safety apps fail when victims are in basements, remote areas, or network dead zones — precisely when they need help most.
 
-**Nirbhay** solves this with a revolutionary **Mobile Ad-hoc Network (MANET)** that bounces SOS signals device-to-device until reaching the internet — ensuring **no woman is ever truly alone**.
+**Uyirkavals** solves this with a revolutionary **Mobile Ad-hoc Network (MANET)** that bounces SOS signals device-to-device until reaching the internet — ensuring **no woman is ever truly alone**.
 
 ---
 
